@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache / compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Databases
+*.db
+automl_studio.db
+
+# Secrets/Configuration
+.env
+
+# Logs and artifacts
+logs/
+artifacts/
+storage/
+
+# Node modules (just in case they are at root)
+node_modules/
+dist/
